@@ -134,3 +134,4 @@ You will need to fire this any time you add/remove a lua file, or rename one.
 ## What next?
 
 You're pretty much done. Simply fire up Garry's Mod and check that everything works fine.
+If you have any issues, or need a feature that Xenium doesn't have, feel free to open an [issue](https://github.com/xCynDev/Xenium/issues).
